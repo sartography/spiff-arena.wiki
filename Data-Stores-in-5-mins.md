@@ -48,3 +48,15 @@
 1. Requires the entire data to be loaded in one shot
 1. Stored in the backend's database, one row per instance/search term
 1. Good only if you are using the Type Ahead Widget
+
+## Interacting with Data Stores
+
+1. From the UI, still some work to be done
+1. Requires manually editing the XML to tweak what the modeler generates
+1. Work in progress
+1. By default Data Stores are global and can be read from any process model
+1. As an alternative, an "upsearch" mechanism is currently being added to allow only using Data Stores defined within the "scope" of a given process model
+1. Branch being worked on to allow JSON Data Stores to be added to a process group
+   1. Only process models in or below that process group can see that Data Store
+   1. Spiff Arena's permission model is then used to decide who can create Data Stores at a given location 
+
