@@ -19,7 +19,7 @@
    1. ClientA requires an old version of SomeSDK, ClientB requires a bleeding-edge version that would conflict
    1. ClientA really needs to talk to a library that is written in Java
    1. ClientA has a proprietary library that cannot be included in the backend
-1. When the backend needs to facilitate a ServiceTask delegate call from SpiffWorkflow it does so in a generic fashion allowed by the Connector Proxy abstraction
+1. When the backend needs to facilitate a ServiceTask delegate call from SpiffWorkflow it does so in a [generic fashion](https://github.com/sartography/spiff-arena/blob/main/spiffworkflow-backend/src/spiffworkflow_backend/services/service_task_service.py#L196) allowed by the Connector Proxy abstraction
 
 ## Connectors
 
