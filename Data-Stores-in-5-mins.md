@@ -32,8 +32,8 @@
 
 1. Allows storing any valid JSON blob
 1. Each blob is segmented by two levels of keys
-   1. An example use case, could be used to manage car lots for a large nationwide dealership
-   1. Top level key is the car lot id
+   1. An example use case, could be used to manage car lots for a large chain of dealerships
+   1. Top level key could be the car lot id
    1. Second level keys could be "inventory", "employees", "weekly-deals", etc
 1. Data is lazy loaded via a function pointer placed in task data
 1. A subset of data is read/written when accessed
