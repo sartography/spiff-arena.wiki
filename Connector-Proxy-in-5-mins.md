@@ -35,4 +35,8 @@
    1. [xero](https://github.com/status-im/spiffworkflow-connector/blob/master/connectors/connector-xero/connector_xero/commands/createInvoice.py)
    1. [waku](https://github.com/status-im/spiffworkflow-connector/blob/master/connectors/connector-waku/connector_waku/commands/sendMessage.py)
 
+## External Contributions More Than Welcome
 
+1. Connector Proxies and Connectors make for excellent targets for external contributions
+1. Can be written in any language and don't require full working knowledge of Spiff Arena
+1. Can utilize Spiff Arena's docker containers and set a custom Connector Proxy URL on boot
