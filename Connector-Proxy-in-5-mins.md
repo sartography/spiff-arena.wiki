@@ -37,6 +37,6 @@
 
 ## External Contributions More Than Welcome
 
-1. Connector Proxies and Connectors make for excellent targets for external contributions
+1. Connector Proxies and Connectors make excellent targets for external contributions
 1. Can be written in any language and don't require full working knowledge of Spiff Arena or BPMN
 1. Can utilize Spiff Arena's docker containers and [set a custom Connector Proxy URL](https://spiff-arena.readthedocs.io/en/latest/DevOps_installation_integration/configure_connector_proxy.html) on boot
