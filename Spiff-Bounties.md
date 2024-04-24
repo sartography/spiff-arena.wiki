@@ -38,8 +38,7 @@ You are now ready to start development.
 ### 6. Submit your PR
 After you have submitted your PR, please head to Spiff using the notification in your Discord and complete the form in Spiff.
 
-### 7. We review PR
 Our devs and QAs will review your PR.
 
-### 9. PR approved, payment made
+### 8. PR approved, payment made
 Once the PR has been approved, you will get a Discord notification from Spiff and you can follow the instruction to get paid into your crypto wallet.
