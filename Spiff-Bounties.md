@@ -1,7 +1,9 @@
 ### Intro
 SpiffWorkflow is an open-source project and we would love to grow the developer community around this project.
 
-We have a large backlog of feature requests by clients and we wanted to get developers (you) to help up build these extensions. We're lucky that our clients are happy to pay for the development of these extensions and this whole project: Spiff Bounties is about that!
+We have a large backlog of feature requests by clients and we wanted to get developers (you) to help up build these extensions. We're lucky that our clients are happy to pay for the development of these extensions and which serves 2 purposes:
+1. Client get what they want
+2. The developer (you) get paid to upskill and develop on Spiff
 
 ### Product Backlog
 We build everything out in the open, which is part of our Ethos. Our product backlog is available for anyone to view on GitHub Projects and we also have an active Discord channel where we spend a lot of time discussing tickets.
