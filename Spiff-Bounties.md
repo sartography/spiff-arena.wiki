@@ -11,6 +11,7 @@ We are really excited about growing our Spiff community and cannot wait for you 
 We build everything out in the open, which is part of our Ethos. Our product backlog is available for anyone to view on GitHub Projects and we also have an active Discord channel where we spend most of our time discussing tickets.
 
 [Spiff Bounties GitHub backlog](https://github.com/orgs/sartography/projects/3/views/15)
+
 [Spiff Bounties Discord channel](https://discord.com/channels/988461230714933349/1222887699980222474)
 
 Feel free to click around the backlog to see everything that we're upto. You may find our Board and Roadmap views interesting!
@@ -20,7 +21,9 @@ Feel free to click around the backlog to see everything that we're upto. You may
 Browse the board and find something you are interested in. Each issue goes through a process where the internal core team agrees this is a good issue for a new developer learning Spiff. A high level solution design is discussed and an estimate is put on the ticket.
 
 ### 2. Join the Discord channel and introduce yourself
-<placeholder>
+Please join this discord server and introduce yourself in 1 paragraph.
+
+Here is a sample introduction to help you get started: *[put sample here]*
 
 ### 3. Ask questions about the issue
 We encourage you to start a chat about the issue and ask any questions or validate your thinking on how you plan on solving it.
@@ -33,10 +36,10 @@ The bounty team will review your request and approve it in Spiff.
 You are now ready to start development. 
 
 ### 6. Submit your PR
-<placeholder>
+After you have submitted your PR, please head to Spiff using the notification in your Discord and complete the form in Spiff.
 
 ### 7. We review PR
-<placeholder>
+Our devs and QAs will review your PR.
 
 ### 9. PR approved, payment made
-<placeholder>
+Once the PR has been approved, you will get a Discord notification from Spiff and you can follow the instruction to get paid into your crypto wallet.
