@@ -18,19 +18,20 @@ Feel free to click around the backlog to see everything that we're upto. You may
 
 ## Getting started
 ### 1. Find what you want to work on
-Browse the board and find something you are interested in. Each issue goes through a process where the internal core team agrees this is a good issue for a new developer learning Spiff. A high level solution design is discussed and estimated.
+Browse the board and find something you are interested in. Each issue goes through a process where the internal core team agrees this is a good issue for a new developer learning Spiff. A high level solution design is discussed and an estimate is put on the ticket.
 
 ### 2. Join the Discord channel and introduce yourself
 <placeholder>
 
 ### 3. Ask questions about the issue
-<placeholder>
+We encourage you to start a chat about the issue and ask any questions or validate your thinking on how you plan on solving it.
 
 ### 4. Apply for issue assignment
-<placeholder>
+Now that we know you, you are ready to apply for the issue assignment, within Spiff itself. Follow this URL.
 
 ### 5. Get approved
-<placeholder>
+The bounty team will review your request and approve it in Spiff. 
+You are now ready to start development. 
 
 ### 6. Submit your PR
 <placeholder>
