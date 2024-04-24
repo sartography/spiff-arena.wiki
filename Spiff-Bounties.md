@@ -17,18 +17,18 @@ We build everything out in the open, which is part of our Ethos. Our product bac
 Feel free to click around the backlog to see everything that we're upto. You may find our Board and Roadmap views interesting!
 
 ## Getting started
-###1. Find what you want to work on
+### 1. Find what you want to work on
 
-###2. Join the Discord channel and introduce yourself
+### 2. Join the Discord channel and introduce yourself
 
-###3. Get familiar with the ticket by kicking off a discussion in Discord
+### 3. Get familiar with the ticket by kicking off a discussion in Discord
 
-###4. Apply for assignment of ticket
+### 4. Apply for assignment of ticket
 
-###5. Get approved
+### 5. Get approved
 
-###6. Submit your PR
+### 6. Submit your PR
 
-###7. We review PR
+### 7. We review PR
 
-###9. Get paid
+### 9. Get paid
