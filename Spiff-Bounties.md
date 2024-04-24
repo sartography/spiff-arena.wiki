@@ -18,17 +18,25 @@ Feel free to click around the backlog to see everything that we're upto. You may
 
 ## Getting started
 ### 1. Find what you want to work on
+Browse the board and find something you are interested in. Each issue goes through a process where the internal core team agrees this is a good issue for a new developer learning Spiff. A high level solution design is discussed and estimated.
 
 ### 2. Join the Discord channel and introduce yourself
+<placeholder>
 
 ### 3. Ask questions about the issue
+<placeholder>
 
 ### 4. Apply for issue assignment
+<placeholder>
 
 ### 5. Get approved
+<placeholder>
 
 ### 6. Submit your PR
+<placeholder>
 
 ### 7. We review PR
+<placeholder>
 
-### 9. Get paid
+### 9. PR approved, payment made
+<placeholder>
