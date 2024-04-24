@@ -8,7 +8,7 @@ We have a large backlog of feature requests by clients and we wanted to get deve
 ### Product Backlog
 We build everything out in the open, which is part of our Ethos. Our product backlog is available for anyone to view on GitHub Projects and we also have an active Discord channel where we spend a lot of time discussing tickets.
 
-[Spiff Bounties backlog](https://github.com/orgs/sartography/projects/3/views/15)
+[Spiff Bounties GitHub backlog](https://github.com/orgs/sartography/projects/3/views/15)
 
 [Spiff Bounties Discord channel](https://discord.com/channels/988461230714933349/1222887699980222474)
 
