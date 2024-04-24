@@ -7,6 +7,7 @@ We have a large backlog of feature requests by clients and we wanted to get deve
 
 We are really excited about growing our Spiff community and cannot wait for you to see our vision for Spiff and get excited and work with us!
 
+
 ### Product Backlog
 We build everything out in the open, which is part of our Ethos. Our product backlog is available for anyone to view on GitHub Projects and we also have an active Discord channel where we spend most of our time discussing tickets.
 
@@ -15,6 +16,7 @@ We build everything out in the open, which is part of our Ethos. Our product bac
 [Spiff Bounties Discord channel](https://discord.com/channels/988461230714933349/1222887699980222474)
 
 Feel free to click around the backlog to see everything that we're upto. You may find our Board and Roadmap views interesting!
+
 
 ## Getting started
 ### 1. Find what you want to work on
