@@ -13,7 +13,7 @@ We build everything out in the open, which is part of our Ethos. Our product bac
 
 [Spiff Bounties GitHub backlog](https://github.com/orgs/sartography/projects/3/views/15)
 
-[Spiff Bounties Discord channel](https://discord.com/channels/988461230714933349/1222887699980222474)
+[Spiff Bounties Discord channel](https://discord.com/channels/988461230714933349/1225175321163337900)
 
 Feel free to click around the backlog to see everything that we're upto. You may find our Board and Roadmap views interesting!
 
