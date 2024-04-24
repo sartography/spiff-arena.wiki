@@ -21,9 +21,9 @@ Feel free to click around the backlog to see everything that we're upto. You may
 
 ### 2. Join the Discord channel and introduce yourself
 
-### 3. Get familiar with the ticket by kicking off a discussion in Discord
+### 3. Ask questions about the issue
 
-### 4. Apply for assignment of ticket
+### 4. Apply for issue assignment
 
 ### 5. Get approved
 
