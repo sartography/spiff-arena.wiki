@@ -40,3 +40,8 @@ Our devs and QAs will review your PR.
 
 ### 8. PR approved, payment made
 Once the PR has been approved, you will get a Discord notification from Spiff, and you can follow the instructions to get paid into your crypto wallet.
+
+## FAQ
+1. Solution architecture diagram
+2. Extensions framework
+3. What else?
