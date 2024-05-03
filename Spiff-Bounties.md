@@ -2,8 +2,8 @@
 SpiffWorkflow is an open-source project. Our objective is to grow the developer community around this project.
 
 We have a large backlog of feature requests from clients and we want developers (like you) to help us build these extensions. We're fortunate that our clients are happy to pay for the development of these extensions, which serves two purposes:
-1. Clients get what they want.
-2. Developers (you) get paid to upskill and develop on Spiff.
+1. Clients get what they want
+2. Developers (you) get paid to upskill and develop on Spiff
 
 We are really excited about growing our Spiff community and cannot wait for you to see our vision for Spiff and get excited to work with us!
 
